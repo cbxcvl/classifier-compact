@@ -88,8 +88,10 @@ Needs pi 1.8 or newer. The tests need Node 22+ (`--experimental-strip-types`).
 As a pi package:
 
 ```sh
+pi install npm:classifier-compact
+
+# or straight from the repository
 pi install git:github.com/cbxcvl/classifier-compact@v0.1.0
-# once published to npm: pi install npm:classifier-compact
 ```
 
 Add `--local` to declare it in the project's `.pi/settings.json` instead of your
