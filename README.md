@@ -1,5 +1,7 @@
 # classifier-compact
 
+[![test](https://github.com/cbxcvl/classifier-compact/actions/workflows/test.yml/badge.svg)](https://github.com/cbxcvl/classifier-compact/actions/workflows/test.yml)
+
 Classifier-driven context compaction for [pi](https://github.com/earendil-works/pi-coding-agent). Nothing is paraphrased away.
 
 Instead of asking a chat model to summarize the history pi is about to discard, a **decision model** scores every turn on a 0–3 scale ("how much would an engineer resuming this task need this verbatim?") and code spends the budget. Nothing is paraphrased away: the survivors go into the summary exactly as they were written.
