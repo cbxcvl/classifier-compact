@@ -1,0 +1,4 @@
+# tests/setup.sh creates these symlinks to the installed pi release
+node_modules/
+
+*.log
