@@ -85,6 +85,18 @@ Its sections are split on their `### [hh:mm]` headers, flattened, scored like an
 
 Needs pi 1.8 or newer. The tests need Node 22+ (`--experimental-strip-types`).
 
+As a pi package:
+
+```sh
+pi install git:github.com/cbxcvl/classifier-compact@v0.1.0
+# once published to npm: pi install npm:classifier-compact
+```
+
+Add `--local` to declare it in the project's `.pi/settings.json` instead of your
+personal settings. From a checkout, `pi install .` does the same.
+
+Without the package manager, `install.sh` copies the same two extensions:
+
 ```sh
 git clone https://github.com/cbxcvl/classifier-compact.git
 cd classifier-compact
@@ -93,7 +105,7 @@ sh install.sh                 # user-wide: every project
 sh install.sh --project ~/src/my-app
 ```
 
-That copies the two extensions, and for a project install merges `.pi/settings.json`. Restart pi; project-local resources need [project trust](https://pi.dev/docs/security) (`--approve` covers non-interactive runs).
+For a project install it also merges `.pi/settings.json`. Restart pi; project-local resources need [project trust](https://pi.dev/docs/security) (`--approve` covers non-interactive runs).
 
 Store a classifier credential:
 

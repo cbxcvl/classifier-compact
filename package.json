@@ -1,0 +1,47 @@
+{
+  "name": "classifier-compact",
+  "version": "0.1.0",
+  "description": "Classifier-driven, extractive context compaction for pi — a decision model ranks each turn, code assembles the summary verbatim",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "context-compaction",
+    "compaction",
+    "classifier",
+    "coding-agent",
+    "agent",
+    "llm"
+  ],
+  "license": "MIT",
+  "author": "Carlos Buratto",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cbxcvl/classifier-compact.git"
+  },
+  "homepage": "https://github.com/cbxcvl/classifier-compact#readme",
+  "bugs": {
+    "url": "https://github.com/cbxcvl/classifier-compact/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/classifier-compact.ts",
+      "./extensions/nace-provider.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "files": [
+    "extensions",
+    "docs",
+    "tests",
+    "install.sh",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ]
+}
